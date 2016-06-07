@@ -10,3 +10,4 @@ Rules:
 #include "filename"
 ``` 
 5 Do not write any translate language in your code.
+6.Feedback your issue everyday.
